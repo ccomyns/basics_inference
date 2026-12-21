@@ -199,7 +199,7 @@ def filing_profile(z, names, sub, today, listed):
     registered = False
     for form, day, number in filings(z, names, sub):
         base = form.split("/")[0]
-        if (number or "").startswith("814-"):
+        if (number or "").startswith("814-") and base not in ("3", "4", "5"):  # those are ownership reports about a fund the company holds
             fund = fund or "Business development company"
         elif base in ("N-CSR", "N-CSRS", "NPORT-P"):
             fund = fund or "Closed-end or registered fund"

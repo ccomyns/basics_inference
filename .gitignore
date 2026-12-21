@@ -2,3 +2,11 @@
 data/raw/
 __pycache__/
 data/companies.db
+# data stays local
+crunchmini_all_data.json
+data/*.csv
+data/manifest.json
+data/vc/*.csv
+data/company_data_seed/*.csv
+data/company_data_seed/manifest.json
+pipeline/vc/*.csv
